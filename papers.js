@@ -105,7 +105,7 @@ const papers = [
     "venue": "arXiv",
     "year": 2026,
     "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
-    "authors": "Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu†, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang†, Ying Shan, Yanyong Zhang",
+    "authors": "Chaofan Luo, Zihao Yang, Wangbo Yu†, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang†, Ying Shan, Yanyong Zhang",
     "en": "WorldRender pairs video with 3D scenes at several levels of detail. A geometry-guided memory retrieves earlier views when the camera returns to a familiar place.",
     "zh": "将视频与多种精细程度的三维代理场景配对，并利用几何信息检索历史视角，使相机重访同一地点时画面保持一致。",
     "paper": "https://arxiv.org/abs/2612.11702",
