@@ -38,7 +38,9 @@ function paperRow(p) {
   head.append(link(p.title,p.paper));
   p.authors.split(", ").forEach((name,i)=>{
     if(i) authors.append(", ");
-    authors.append(name === "Shaofeng Zhang" ? el("b","",name) : name);
+    authors.append(
+      name.includes("Shaofeng Zhang") ? el("b", "", name) : name
+    );
   });
   const refs = el("div","refs");
   function add(label, url, symbol) {
