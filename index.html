@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaofeng Zhang · 张少锋 | USTC</title>
+<meta name="description" content="Shaofeng Zhang (张少锋), University of Science and Technology of China. Research in representation learning, multimodal understanding, video generation and world models.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="papers.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.7" width="20" height="14.6" rx="2" /><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><ellipse cx="12" cy="12" rx="4.1" ry="9.3"/><path d="M3 12h18"/></symbol>
+<symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5 11v6q7 5 14 0v-6m3-1v7"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.57.11.79-.24.79-.55v-2.14c-3.2.69-3.88-1.35-3.88-1.35-.52-1.32-1.28-1.67-1.28-1.67-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.1 11.1 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.13c0 .31.21.67.8.55A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8m-8 4h6"/></symbol>
+<symbol id="quote" viewBox="0 0 24 24"><path d="M3 17v-5a6 6 0 0 1 6-6M3 12h6v6H3zm11 5v-5a6 6 0 0 1 6-6m-6 6h6v6h-6z"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="39" height="36">Shaofeng Zhang</a>
+<nav aria-label="Navigation"><a href="#about" aria-current="location" data-zh="关于我">About</a><a href="#research" data-zh="研究方向">Research</a><a href="#publications" data-zh="代表作">Publications</a></nav>
+<button id="lang" type="button"><svg><use href="#globe"/></svg><span data-zh="English">中文</span></button>
+</div></header>
+<main>
+<div class="mast">
+<section class="wrap" id="about" aria-labelledby="name">
+<div class="portrait"><img src="assets/shaofeng.png" width="248" height="298" alt="Shaofeng Zhang 张少锋"></div>
+<div class="profile">
+<h1 id="name"><span data-zh="张少锋">Shaofeng Zhang</span> <small data-zh="Shaofeng Zhang">张少锋</small></h1>
+<div class="position"><span data-zh="预聘副教授">Tenure-track Assistant Professor</span><span class="separator"> · </span><a href="https://saids.ustc.edu.cn/" data-zh="人工智能与数据科学学院">School of Artificial Intelligence and Data Science</a></div>
+<a class="university" href="https://www.ustc.edu.cn/" data-zh="中国科学技术大学（USTC）">University of Science and Technology of China (USTC)</a>
+<p class="bio" data-zh="我研究如何让机器从视觉观测中学习世界的结构与变化规律。我的工作从图像和点云的自监督学习出发，将三维几何与图像语义、语言对齐，再利用这些信息生成运动合理、空间连贯的视频。">I study how machines learn the structure and dynamics of the visual world. I explore how geometry learned from images and point clouds can support language understanding and guide video generation.</p>
+<div class="contacts">
+<a href="mailto:sfzhang@ustc.edu.cn"><svg><use href="#mail"/></svg>sfzhang@ustc.edu.cn</a>
+<a href="https://scholar.google.com/citations?user=PgZB3vIAAAAJ&amp;hl=zh-CN"><svg><use href="#cap"/></svg>Google Scholar</a>
+<a href="https://github.com/Sherrylone"><svg><use href="#github"/></svg>GitHub</a>
+</div>
+</div>
+</section>
+</div>
+<div class="wrap">
+<section id="research" aria-labelledby="overview">
+<div class="research-head"><h2 id="overview" data-zh="研究方向">Research</h2>
+<span class="line"></span>
+<p data-zh="从视觉表征到世界模型">From visual representations to world models</p></div>
+<div class="path">
+<a class="stage" href="#representation">
+<span class="art" role="img" aria-label="Image patches and a point cloud of a car"></span>
+<span class="track" aria-hidden="true"><i></i></span>
+<h3 data-zh="表征学习">Representation Learning</h3>
+<p data-zh="图像块记录车轮的纹理，点云刻画它的形状。自监督学习让模型从这些局部线索中恢复物体结构。">Image patches capture texture. Points trace shape. Self-supervision turns these local cues into features that describe the car’s structure.</p>
+</a>
+<a class="stage" href="#multimodal">
+<span class="art" role="img" aria-label="Geometric model of the car with its parts identified"><span aria-hidden="true" class="callout window" data-zh="车窗">Window</span><span aria-hidden="true" class="callout wheel" data-zh="前轮">Front wheel</span></span>
+<span class="track" aria-hidden="true"><i></i></span>
+<h3 data-zh="多模态理解">Multimodal Understanding</h3>
+<p data-zh="把局部特征与图像语义和语言对齐，模型就能将“前轮”这个词对应到车身上具体的三维位置。">Aligning those features with images and language connects the words “front wheel” to a specific part of the car in 3D.</p>
+</a>
+<a class="stage" href="#world">
+<span class="art" role="img" aria-label="The same car driving along a lakeside road"></span>
+<span class="track" aria-hidden="true"><i></i></span>
+<h3 data-zh="视频生成与世界模型">Video Generation &amp; World Models</h3>
+<p data-zh="结合几何、语义与运动信息，视频模型在生成下一帧时，既要保持车辆外观一致，也要让车轮随行驶而转动。">Geometry, semantics and motion guide the next frame. The car should keep its appearance while its wheels turn as it moves.</p>
+</a>
+</div>
+</section>
+<section id="publications" aria-labelledby="selected">
+<div class="pub-heading"><h2 id="selected" data-zh="代表作">Selected Publications</h2><a href="https://scholar.google.com/citations?user=PgZB3vIAAAAJ&amp;hl=zh-CN"><svg><use href="#cap"/></svg><span data-zh="完整论文列表">Full list on Google Scholar</span></a></div>
+<div class="filters" role="group" aria-label="Research area">
+<button data-filter="all" aria-pressed="true" data-zh="全部">All</button>
+<button data-filter="representation" aria-pressed="false" data-zh="表征学习">Representation Learning</button>
+<button data-filter="multimodal" aria-pressed="false" data-zh="多模态理解">Multimodal Understanding</button>
+<button data-filter="world" aria-pressed="false" data-zh="视频生成与世界模型">Video Generation &amp; World Models</button>
+</div>
+<div id="list" aria-live="polite"></div>
+<noscript><a href="https://scholar.google.com/citations?user=PgZB3vIAAAAJ">View all publications on Google Scholar</a></noscript>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><span>© 2026 Shaofeng Zhang</span><a href="mailto:sfzhang@ustc.edu.cn">sfzhang@ustc.edu.cn</a></div></footer>
+<dialog aria-labelledby="bibtitle"><div class="dialogtitle"><h3 id="bibtitle">BibTeX</h3><button id="close" aria-label="Close">×</button></div><pre></pre><button id="copy" data-zh="复制引用">Copy citation</button></dialog>
+</body>
+</html>

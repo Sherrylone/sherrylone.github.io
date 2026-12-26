@@ -1,0 +1,127 @@
+// Records appear in the order shown on the homepage. See README.md for editing.
+const papers = [
+  {
+    "key": "zhang2022zerocl",
+    "area": "representation",
+    "venue": "ICLR",
+    "year": 2022,
+    "title": "Zero-CL: Instance and Feature decorrelation for negative-free symmetric contrastive learning",
+    "authors": "Shaofeng Zhang, Feng Zhu, Junchi Yan, Rui Zhao, Xiaokang Yang",
+    "en": "How can a model learn without negative pairs? Zero-CL reduces correlations across samples or feature dimensions to keep representations from collapsing.",
+    "zh": "没有负样本，如何避免模型为所有输入给出相同的表征？Zero-CL 从样本和特征两个维度分别设计去相关目标，缓解表征坍塌。",
+    "code": "https://github.com/Sherrylone/Zero-CL",
+    "paper": "https://openreview.net/forum?id=RAW9tCdVxLj"
+  },
+  {
+    "key": "zhang2023ccmim",
+    "area": "representation",
+    "venue": "ICLR",
+    "year": 2023,
+    "title": "Contextual Image Masking Modeling via Synergized Contrasting without View Augmentation for Faster and Better Visual Pretraining",
+    "authors": "Shaofeng Zhang, Feng Zhu, Rui Zhao, Junchi Yan",
+    "en": "ccMIM combines masked image modeling with contrastive learning. It uses context to select informative patches for masking without requiring a second augmented view.",
+    "zh": "ccMIM 将掩码图像建模与对比学习结合，根据上下文优先遮挡语义信息丰富的图像块，无需额外构造增强视图。",
+    "code": "https://github.com/Sherrylone/ccMIM",
+    "paper": "https://openreview.net/forum?id=A3sgyt4HWp"
+  },
+  {
+    "key": "zhang2025cr2pq",
+    "area": "representation",
+    "venue": "ICLR",
+    "year": 2025,
+    "title": "CR2PQ: Continuous Relative Rotary Positional Query for Dense Visual Representation Learning",
+    "authors": "Shaofeng Zhang, Qiang Zhou, Sitong Wu, Haoru Tan, Zhibin Wang, Jinfa Huang, Junchi Yan",
+    "en": "Continuous rotary embeddings encode the relative positions of patches across views, even when their sampling grids do not line up.",
+    "zh": "用连续旋转位置编码描述跨视图的相对位置，让采样网格没有对齐的图像块也能建立对应关系。",
+    "paper": "https://openreview.net/forum?id=3l6PwssLNY",
+    "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/510cfd9945f8bde6f0cf9b27ff1f8a76-Paper-Conference.pdf"
+  },
+  {
+    "key": "zhang2024pcpmae",
+    "area": "representation",
+    "venue": "NeurIPS",
+    "year": 2024,
+    "distinction": "Spotlight",
+    "title": "PCP-MAE: Learning to Predict Centers for Point Masked Autoencoders",
+    "authors": "Xiangdong Zhang, Shaofeng Zhang, Junchi Yan",
+    "en": "Predicting the centers of masked point cloud patches forces the encoder to infer missing geometry from the visible parts of an object.",
+    "zh": "让编码器根据物体的可见部分预测被遮挡点云块的中心，减少直接提供中心坐标带来的几何信息泄露。",
+    "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/9302e68244b2a9aa8cf6e3bf560d2de5-Abstract-Conference.html",
+    "code": "https://github.com/aHapBean/PCP-MAE"
+  },
+  {
+    "key": "su2026geometry",
+    "area": "multimodal",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "title": "Geometry-Guided Semantic Reconstruction for 3D Instance Segmentation",
+    "authors": "Yuanhao Su, Shaofeng Zhang",
+    "en": "A 3D encoder learns to recover masked image features projected onto a point cloud. The geometry of the scene controls how much visual information enters the encoder.",
+    "zh": "让三维编码器恢复投影到点云后被遮挡的二维语义特征，并用场景几何调节这些特征的注入方式，帮助模型区分相邻物体。",
+    "code": "https://github.com/yharoldsu0627/Geometry_Guided_Semantic_Reconstruction",
+    "paper": "https://arxiv.org/abs/2610.16122"
+  },
+  {
+    "key": "su2026pointalign",
+    "area": "multimodal",
+    "venue": "CVPR",
+    "year": 2026,
+    "title": "PointAlign: Feature-Level Alignment Regularization for 3D Vision-Language Models",
+    "authors": "Yuanhao Su, Shaofeng Zhang, Xiaosong Jia, Qi Fan",
+    "en": "Aligning intermediate features with the original point cloud tokens helps a language model retain geometric details as it describes an object.",
+    "zh": "将语言模型中间层的点云特征与输入特征对齐，帮助模型在描述三维物体时保留局部几何细节。",
+    "paper": "https://arxiv.org/abs/2603.00412",
+    "code": "https://github.com/yharoldsu0627/PointAlign",
+    "pages": "22100--22110",
+    "pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Su_PointAlign_Feature-Level_Alignment_Regularization_for_3D_Vision-Language_Models_CVPR_2026_paper.pdf"
+  },
+  {
+    "key": "tan2026dreamworld",
+    "area": "world",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "title": "DreamWorld: Unified World Modeling in Video Generation",
+    "authors": "Boming Tan, Xiangdong Zhang, Ning Liao, Jingtao Zhang, Yuqing Zhang, Xiaoqiu Zhong, Xiaosong Jia, Xue Yang, Yanyong Zhang, Shaofeng Zhang",
+    "en": "DreamWorld predicts motion, 3D geometry and semantic features alongside video frames. These predictions guide generation so objects stay consistent as they move.",
+    "zh": "在生成视频的同时预测光流、三维几何和语义特征，再用这些预测引导生成，使运动中的物体保持结构与语义一致。",
+    "paper": "https://arxiv.org/abs/2603.00466",
+    "code": "https://github.com/ABU121111/DreamWorld"
+  },
+  {
+    "key": "zhang2025videorepa",
+    "area": "world",
+    "venue": "NeurIPS",
+    "year": 2025,
+    "title": "VideoREPA: Learning Physics for Video Generation through Relational Alignment with Foundation Models",
+    "authors": "Xiangdong Zhang, Jiaqi Liao, Shaofeng Zhang, Fanqing Meng, Xiangpeng Wan, Junchi Yan, Yu Cheng",
+    "en": "VideoREPA transfers physical knowledge from a video understanding model to a generator by matching the relationships between visual tokens across space and time.",
+    "zh": "通过对齐视觉词元之间的时空关系，将视频理解模型学到的物理知识迁移到视频生成模型中，使生成的运动更符合物理常识。",
+    "code": "https://github.com/aHapBean/VideoREPA",
+    "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1d4973f5d21708abef3cd6f17d842c8-Abstract-Conference.html"
+  },
+  {
+    "key": "luo2026worldrender",
+    "area": "world",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "authors": "Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang",
+    "en": "WorldRender pairs video with 3D scenes at several levels of detail. A geometry-guided memory retrieves earlier views when the camera returns to a familiar place.",
+    "zh": "将视频与多种精细程度的三维代理场景配对，并利用几何信息检索历史视角，使相机重访同一地点时画面保持一致。",
+    "paper": "https://arxiv.org/abs/2612.11702",
+    "code": "https://github.com/TencentARC/WorldRender"
+  },
+  {
+    "key": "jiang2026previsworld",
+    "area": "world",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+    "authors": "Chenxing Jiang, Zihao Yang, Zhaohai Li, Xinyu Fang, Shifeng Liu, Songtao Jiang, Shuming Liu, Xin Zhou, Zongchuang Zhao, Zichao Nie, Sibo Song, Sirui Zhao, Bang Zhang, Yawen Zeng, Shaofeng Zhang, Dayiheng Liu, Fei Huang, Yu Cheng, Bo Zheng, Xiaoyong Zhu, Houwen Peng, Zhibo Yang",
+    "en": "PrevisWorld tests how well video models follow a 3D plan. It evaluates scene layout, articulated motion and part geometry separately to trace errors from a proxy scene to the final video.",
+    "zh": "PrevisWorld 分别考查空间布局、关节动作和部件几何，追踪三维预演场景中的误差如何传递到最终视频，评估智能体对视频生成的控制能力。",
+    "code": "https://github.com/PrevisWorld/PrevisWorld",
+    "project": "https://previsworld.github.io/",
+    "paper": "https://arxiv.org/abs/2612.02018"
+  }
+];
